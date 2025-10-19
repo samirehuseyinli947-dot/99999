@@ -1,0 +1,13 @@
+#include <iostream>
+using namespace std;
+int main() {
+    int saniyə;
+    cout << " saniyə daxil edin: ";
+    cin >> saniyə;
+    int saat = saniyə / 3600;
+    int dəqiqə = (saniyə % 3600) / 60;
+    int qalan_saniyə = saniyə % 60;
+    cout << "saat: " << saat << endl;
+    cout << "dəqiqə: " << dəqiqə << endl;
+    cout << "saniyə: " << qalan_saniyə << endl;
+}
